@@ -15,7 +15,7 @@ For most slack integrations, you would use a slack app add on at the [slack app 
 2. Choose the projects tab on the side navigation panel and choose add project
 3. Choose the app from the list got from github. You'll be taken to a page where you choose the language that the application is designed in. This creates a sample config.yaml file that is used to configure circle ci. Copy the config file and start building. After this any push to git will be tested. 
 4. Add the config file to your project in a .circleci folder and push the changes to github.
-5. You might need to make changes to the config file depending on the extra features needed for the project to run, like adding [postgres](https://circleci.com/docs/2.0/postgres-config/), or adding commands that are supposed to run before the tests and also adding 
+5. You might need to make changes to the config file depending on the extra features needed for the project to run, like adding [postgres](https://circleci.com/docs/2.0/postgres-config/), or adding commands that are supposed to run before the tests and also adding code climate or coveralls for coverage
 
 ## Code Climate
 
